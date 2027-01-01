@@ -16,6 +16,15 @@
    "use": "sig",
    "alg": "ES256",
    "kid": "np-hunt-agent-1"
+  },
+  {
+   "kty": "EC",
+   "crv": "P-256",
+   "x": "cN56ovemJRubb8z2Zs8Tv8CVpmxM4vswNAMG5-a6kNI",
+   "y": "7s6z1CYolMS5ONxwXZbzC4tydYzNPmNY2u4uthfcNzc",
+   "use": "sig",
+   "alg": "ES256",
+   "kid": "np-hunt-agent-2"
   }
  ]
 }
