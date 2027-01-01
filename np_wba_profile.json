@@ -4,35 +4,9 @@
   "services": {
    "dev.ucp.shopping": []
   },
-  "signing_keys": [
-   {
-    "kty": "OKP",
-    "crv": "Ed25519",
-    "alg": "EdDSA",
-    "x": "m8K6VPk4yeYzfE3Mn-zUmFn1WYn5lNc9rVVPO30pONA",
-    "use": "sig",
-    "kid": "np-hunt-ed-1"
-   },
-   {
-    "kty": "EC",
-    "crv": "P-256",
-    "x": "Nn1Lg8SmraEreecZ1Z-K2UbxznKAEwbv31WP4iYdtO0",
-    "y": "mXfksEqJqrEWGqWaHpAj4VRLXPxbwS7gleEul1ii9Gs",
-    "use": "sig",
-    "alg": "ES256",
-    "kid": "np-hunt-agent-1"
-   }
-  ]
+  "payment_handlers": {}
  },
- "signing_keys": [
-  {
-   "kty": "OKP",
-   "crv": "Ed25519",
-   "alg": "EdDSA",
-   "x": "m8K6VPk4yeYzfE3Mn-zUmFn1WYn5lNc9rVVPO30pONA",
-   "use": "sig",
-   "kid": "np-hunt-ed-1"
-  },
+ "keys": [
   {
    "kty": "EC",
    "crv": "P-256",
@@ -41,6 +15,14 @@
    "use": "sig",
    "alg": "ES256",
    "kid": "np-hunt-agent-1"
+  },
+  {
+   "kty": "OKP",
+   "crv": "Ed25519",
+   "alg": "EdDSA",
+   "x": "m8K6VPk4yeYzfE3Mn-zUmFn1WYn5lNc9rVVPO30pONA",
+   "use": "sig",
+   "kid": "np-hunt-ed-1"
   }
  ]
 }
