@@ -1,0 +1,19 @@
+{
+ "ucp": {
+  "version": "2026-08-25",
+  "services": {
+   "dev.ucp.shopping": []
+  }
+ },
+ "signing_keys": [
+  {
+   "kty": "EC",
+   "crv": "P-256",
+   "x": "Nn1Lg8SmraEreecZ1Z-K2UbxznKAEwbv31WP4iYdtO0",
+   "y": "mXfksEqJqrEWGqWaHpAj4VRLXPxbwS7gleEul1ii9Gs",
+   "use": "sig",
+   "alg": "ES256",
+   "kid": "za68lCdcRu93QuFL5i6IpD6dFfB1jqa0NSog4yiMANg"
+  }
+ ]
+}
