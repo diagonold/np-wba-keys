@@ -6,6 +6,14 @@
   },
   "signing_keys": [
    {
+    "kty": "OKP",
+    "crv": "Ed25519",
+    "alg": "EdDSA",
+    "x": "m8K6VPk4yeYzfE3Mn-zUmFn1WYn5lNc9rVVPO30pONA",
+    "use": "sig",
+    "kid": "np-hunt-ed-1"
+   },
+   {
     "kty": "EC",
     "crv": "P-256",
     "x": "Nn1Lg8SmraEreecZ1Z-K2UbxznKAEwbv31WP4iYdtO0",
@@ -17,6 +25,14 @@
   ]
  },
  "signing_keys": [
+  {
+   "kty": "OKP",
+   "crv": "Ed25519",
+   "alg": "EdDSA",
+   "x": "m8K6VPk4yeYzfE3Mn-zUmFn1WYn5lNc9rVVPO30pONA",
+   "use": "sig",
+   "kid": "np-hunt-ed-1"
+  },
   {
    "kty": "EC",
    "crv": "P-256",
